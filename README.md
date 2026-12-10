@@ -115,6 +115,12 @@ Everything profiled for Nuclei is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Nuclei Webhooks](https://apis.io/asyncapis/nuclei/nuclei-webhooks/)
+
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -126,6 +132,43 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Nuclei Agentic Access](https://apis.io/agentic-access/nuclei/nuclei-agentic-access/)
+
+#### JSON Schema (51)
+
+The data models the API reads and writes.
+
+- [ActivityEvent](https://apis.io/schemas/nuclei/nuclei-activity-event/)
+- [AgentItem](https://apis.io/schemas/nuclei/nuclei-agent-item/)
+- [Agents](https://apis.io/schemas/nuclei/nuclei-agents/)
+- [AssetCategory](https://apis.io/schemas/nuclei/nuclei-asset-category/)
+- [AssetFilters](https://apis.io/schemas/nuclei/nuclei-asset-filters/)
+- [AssetPolicy](https://apis.io/schemas/nuclei/nuclei-asset-policy/)
+- [AssetPolicySuggestionsResponse](https://apis.io/schemas/nuclei/nuclei-asset-policy-suggestions-response/)
+- [AutomationScanData](https://apis.io/schemas/nuclei/nuclei-automation-scan-data/)
+- [CombolistExposureCount](https://apis.io/schemas/nuclei/nuclei-combolist-exposure-count/)
+- [ConfigResponse](https://apis.io/schemas/nuclei/nuclei-config-response/)
+- [ConfigTypeEnum](https://apis.io/schemas/nuclei/nuclei-config-type-enum/)
+- [ContributorSummary](https://apis.io/schemas/nuclei/nuclei-contributor-summary/)
+- [CoverageStats](https://apis.io/schemas/nuclei/nuclei-coverage-stats/)
+- [CustomersCount](https://apis.io/schemas/nuclei/nuclei-customers-count/)
+- [DomainVerificationRequest](https://apis.io/schemas/nuclei/nuclei-domain-verification-request/)
+- [DomainVerificationType](https://apis.io/schemas/nuclei/nuclei-domain-verification-type/)
+- [EnumerationConfig](https://apis.io/schemas/nuclei/nuclei-enumeration-config/)
+- [EnumerationHistoryDataResponse](https://apis.io/schemas/nuclei/nuclei-enumeration-history-data-response/)
+- [EnumerationIDTypes](https://apis.io/schemas/nuclei/nuclei-enumeration-idtypes/)
+- [ExportListItem](https://apis.io/schemas/nuclei/nuclei-export-list-item/)
+- [Facets](https://apis.io/schemas/nuclei/nuclei-facets/)
+- [FailedTemplateFileMetadataUpdate](https://apis.io/schemas/nuclei/nuclei-failed-template-file-metadata-update/)
+- [GithubTemplateListItem](https://apis.io/schemas/nuclei/nuclei-integration-list-items/)
+- [InvoiceItem](https://apis.io/schemas/nuclei/nuclei-invoice-item/)
+- [LeakCountryStats](https://apis.io/schemas/nuclei/nuclei-leak-country-stats/)
+- …and 26 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Nuclei Context](https://apis.io/jsonld/nuclei/nuclei-context/)
 
 #### Collections (36)
 
@@ -157,6 +200,18 @@ Postman and Open Collection request collections.
 - [PDCP agents Scans API](https://apis.io/collections/nuclei/open-nuclei-scans-api/)
 - [PDCP agents stats API](https://apis.io/collections/nuclei/open-nuclei-stats-api/)
 - …and 11 more published on APIs.io
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Nuclei Internal Api Certification Overlay](https://apis.io/overlays/nuclei/nuclei-internal-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Nuclei API Rules](https://apis.io/rules/nuclei/nuclei-rules/)
 
 #### Security (4)
 
@@ -191,23 +246,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://nuclei.projectdiscovery.io)
 - [Documentation](https://docs.projectdiscovery.io/tools/nuclei/overview)
+- [Getting started](https://docs.projectdiscovery.io/quickstart/index)
+- [Pricing](https://projectdiscovery.io/pricing)
 - [Blog](https://blog.projectdiscovery.io/rss/)
+- [Compliance](https://security.projectdiscovery.io/)
+- [Terms of service](https://projectdiscovery.io/terms)
+- [Privacy policy](https://projectdiscovery.io/privacy)
 - [GitHub](https://github.com/projectdiscovery)
 
 ## API Evangelist rating
 
-**Kin Score 41.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 60.0 |
-| Contract quality | 47.6 |
-| Contract governance | 0.0 |
-| Operational transparency | 21.1 |
+| Contract quality | 53.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 40.5 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 31.2** — agent-ready
+**Agent readiness 38.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -217,7 +277,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -232,6 +292,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | full |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
