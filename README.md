@@ -72,7 +72,7 @@ Nuclei is an open source vulnerability scanner from ProjectDiscovery that uses Y
 
 Everything profiled for Nuclei is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/nuclei/](https://apis.io/providers/nuclei/)** — or go straight to one of the APIs or properties below.
 
-### APIs (36)
+### APIs (37)
 
 - [Nuclei](https://apis.io/apis/nuclei/nuclei/) — Nuclei is an open source vulnerability scanner from ProjectDiscovery that uses YAML-based templates to find security issues in APIs, web apps, and…
 - [Nuclei Agents API](https://apis.io/apis/nuclei/nuclei-agents-api/) — The agents API from Nuclei — 4 operation(s) for agents.
@@ -105,11 +105,12 @@ Everything profiled for Nuclei is published on APIs.io rather than in this repos
 - [Nuclei Templates API](https://apis.io/apis/nuclei/nuclei-templates-api/) — The templates API from Nuclei — 12 operation(s) for templates.
 - [Nuclei Usage API](https://apis.io/apis/nuclei/nuclei-usage-api/) — The usage API from Nuclei — 1 operation(s) for usage.
 - [Nuclei User API](https://apis.io/apis/nuclei/nuclei-user-api/) — The User API from Nuclei — 3 operation(s) for user.
-- [Nuclei Users API](https://apis.io/apis/nuclei/nuclei-users-api/) — The users API from Nuclei — 12 operation(s) for users.
 - [Nuclei Vuln API](https://apis.io/apis/nuclei/nuclei-vuln-api/) — The vuln API from Nuclei — 1 operation(s) for vuln.
 - [Nuclei Vulnerability API](https://apis.io/apis/nuclei/nuclei-vulnerability-api/) — The Vulnerability API from Nuclei — 9 operation(s) for vulnerability.
 - [Nuclei Vulns API](https://apis.io/apis/nuclei/nuclei-vulns-api/) — The Vulns API from Nuclei — 2 operation(s) for vulns.
 - [Nuclei OAUTH API](https://apis.io/apis/nuclei/nuclei-oauth-api/) — The oauth API from Nuclei — 5 operation(s) for oauth.
+- [Nuclei Signin API](https://apis.io/apis/nuclei/nuclei-signin-api/) — The signin API from Nuclei, for signin.
+- [Nuclei Users API](https://apis.io/apis/nuclei/nuclei-users-api/) — The Users API from Nuclei, for users.
 
 ### Published properties
 
